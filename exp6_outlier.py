@@ -1,3 +1,5 @@
+#Experiment 6  –  Identify and deal with Outliers on the given dataset and evaluate the performance
+
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt

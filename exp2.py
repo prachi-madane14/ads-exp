@@ -1,3 +1,4 @@
+#Experiment 2  –  Apply data cleaning techniques by cleaning the given dataset by handling missing values, duplicates, inconsistencies, outliers, and standardizing formats for better data quality
 import pandas as pd
 import numpy as np
 

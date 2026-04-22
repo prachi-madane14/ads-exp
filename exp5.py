@@ -1,4 +1,5 @@
-# -------------------------------
+#Experiment 5  –  Use SMOTE technique to generate synthetic data on the given dataset and evaluate the performance
+# # -------------------------------
 # 1. Import Libraries
 # -------------------------------
 import pandas as pd
